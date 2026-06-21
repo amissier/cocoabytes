@@ -1,0 +1,21 @@
+<svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="60%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="44" height="44" rx="11" fill="url(#g)"/>
+  <!-- Chocolate bar: 3x3 squares with grooves = 9 bits = a byte -->
+  <rect x="8"  y="8"  width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="18" y="8"  width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="28" y="8"  width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="8"  y="18" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="18" y="18" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="28" y="18" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="8"  y="28" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="18" y="28" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+  <rect x="28" y="28" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+</svg>
